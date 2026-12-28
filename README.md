@@ -72,7 +72,7 @@ Explores revenue performance, ride distance, customer ratings, driver ratings, a
 
 ### Booking Overview
 
-![Booking Overview Dashboard](Images/Booking Overview.png)
+![Booking Overview Dashboard](Images/Booking%20Overview.png)
 
 ## Author
 
