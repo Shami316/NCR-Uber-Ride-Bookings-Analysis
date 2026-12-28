@@ -76,7 +76,7 @@ Explores revenue performance, ride distance, customer ratings, driver ratings, a
 
 ## Author
 
-**Ehtisham Munawar**
+**Ehtesham Munawar**
 
 Aspiring Data Analyst | SQL (PostgreSQL) | Power BI | Excel
 
